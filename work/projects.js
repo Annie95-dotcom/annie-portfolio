@@ -21,7 +21,7 @@ else {
  document.querySelector('main').dataset.case=id;
  for(const k of ['title','category','deck','role','status','disciplines'])el(k).textContent=p[k];
  const covers={grow:'Corporate · ELEVATE · Brand',nomad:'South Africa',gala:'Bloom & Unimaginable',quantum:'Stage to foyer'};
- if(covers[id])el('hero').innerHTML='<div class="media art-cover '+p.color+'" data-asset="'+id+'/"><strong>'+covers[id]+'</strong></div>';
+ if(covers[id])el('hero').innerHTML='<img class="cover" src="../assets/'+id+'/hero.webp" alt="'+covers[id]+'">';
  const story=(h,b)=>`<section class="case-section"><h2>${h}</h2><div><p>${b}</p></div></section>`;
  const part=i=>story(...p.sections[i]);
  const chart=()=>charts[id]();
