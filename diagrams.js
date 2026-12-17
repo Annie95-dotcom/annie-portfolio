@@ -3,7 +3,7 @@ function decisionMap(key,title,root,items,end=''){
  return `<section class="map ${key}"><h3>${title}</h3>${root?'<div class="root">'+root+'</div>':''}<div class="nodes" style="--cols:${items.length}">${cells}</div>${end?'<div class="root">'+end+'</div>':''}</section>`;
 }
 const charts={
- grow:()=>decisionMap('grow','Where should each visitor start?','GROW with Singlife',[
+ grow:()=>decisionMap('grow','Where should each visitor start?','GROW',[
  ['Prospective clients','Corporate website → understand the business and explore its offering.'],
  ['Financial advisers','ELEVATE → find a course, an event or a relevant insight.'],
  ['Brand teams','Brand portal → check guidance on type, imagery and tone of voice.']]),
